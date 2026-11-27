@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envguard-cli"
+version = "0.1.0"
+description = "Validate .env files against .env.example before running your app."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.scripts]
+envguard = "envguard:main"
+
+[tool.setuptools]
+py-modules = ["envguard"]
